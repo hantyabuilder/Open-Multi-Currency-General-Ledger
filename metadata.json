@@ -1,0 +1,6 @@
+{
+  "name": "Open Multi-Currency General Ledger",
+  "description": "Enterprise multi-entity, multi-currency general ledger and financial accounting system (NetSuite/SAP/Xero alternative)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
